@@ -56,6 +56,7 @@ Works with commit [2944a337](https://github.com/CoastalHacking/bndtool-tutorial/
 
 ## Bundle ZAP
 
+Now reading the [wrapping tutorial][enwrap]
 
 [bndtools]: http://bndtools.org/
 [bndtut]:  http://bndtools.org/tutorial.html#installing-bndtools
@@ -65,3 +66,4 @@ Works with commit [2944a337](https://github.com/CoastalHacking/bndtool-tutorial/
 [buildbnd]: https://github.com/bndtools/workspace/blob/master/cnf/build.bnd
 [enmvn]: http://enroute.osgi.org/tutorial_maven/310-central
 [enmvn2]: http://enroute.osgi.org/tutorial_maven/320-local
+[enwrap]: http://enroute.osgi.org/tutorial_wrap/050-start.html
