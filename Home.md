@@ -58,6 +58,27 @@ Works with commit [2944a337](https://github.com/CoastalHacking/bndtool-tutorial/
 
 Now reading the [wrapping tutorial][enwrap]
 
+* Updated the bnd workspace to use the OSGi enRoute templates
+* Created a new bnd project using the OSGi enRoute template (since it does magic w/ `*.provider`)
+
+Yeah ok, so the tutorial glosses over how to add a jar that's not in a known repository (like Central). This isn't helpful...
+
+Now trying [bndtools's tutorial][bndwrap]. Yeah, much easier.
+
+I got the basic premise now. It's really a lot of iteration on the `bnd.bnd`. Now, following the OSGi tutorial makes a lot more sense.
+
+OK, the painz
+
+### Private References
+
+
+http://enroute.osgi.org/tutorial_wrap/270-private-references
+
+### Test Cases
+
+Test cases are included in the distributed jar. Maybe because of this [SO issue](http://stackoverflow.com/questions/5168038/osgi-bnd-how-to-exclude-classes-from-bundle-generation)?
+
+
 [bndtools]: http://bndtools.org/
 [bndtut]:  http://bndtools.org/tutorial.html#installing-bndtools
 [entut]: http://enroute.osgi.org/book/150-tutorials.html
@@ -67,3 +88,4 @@ Now reading the [wrapping tutorial][enwrap]
 [enmvn]: http://enroute.osgi.org/tutorial_maven/310-central
 [enmvn2]: http://enroute.osgi.org/tutorial_maven/320-local
 [enwrap]: http://enroute.osgi.org/tutorial_wrap/050-start.html
+[bndwrap]: https://github.com/bndtools/bndtools/wiki/How-to-Wrap-Bundles
